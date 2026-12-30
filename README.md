@@ -1,7 +1,18 @@
-## Hi there 👋
+## Hi, I am Gamu 👋
 
-<!--
-**Gamuchir/Gamuchir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a newbie focused on cybersecurity.
+
+## 🔭 Current Focus
+- Building [Project Name]
+- Learning [Technology]
+
+## 🛠️ Skills
+- **Languages:** Python, SQL
+- **Tools:** Git, Docker, AWS
+
+## 📫 Connect
+- [LinkedIn] https://www.linkedin.com/in/gamu-mtangi-03839aa5/
+- [Email] N/A
 
 Here are some ideas to get you started:
 
